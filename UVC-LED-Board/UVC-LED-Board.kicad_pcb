@@ -154,6 +154,9 @@
 	(net 9 "unconnected-(U1-SW-Pad8)")
 	(net 10 "unconnected-(U1-SW-Pad12)")
 	(net 11 "unconnected-(U1-BST-Pad13)")
+	(net 12 "unconnected-(U1-SW-Pad8)_1")
+	(net 13 "unconnected-(U1-SW-Pad8)_2")
+	(net 14 "unconnected-(U1-SW-Pad8)_3")
 	(footprint "ProjectFootprints:MPM6010"
 		(layer "F.Cu")
 		(uuid "16977a7e-5d71-4c43-8a99-0053dd9a1ff0")
@@ -182,7 +185,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ProjectFootprints:MPM6010"
 			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
@@ -194,7 +197,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.monolithicpower.com/en/documentview/productdocument/index/version/2/document_type/Datasheet/lang/en/sku/MPM6010GQV/document_id/1917/"
 			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
@@ -255,6 +258,7 @@
 			)
 		)
 		(path "/aaf67f97-93a4-4029-a88f-dab3d1d09c84")
+		(sheetname "Root")
 		(sheetfile "UVC-LED-Board.kicad_sch")
 		(attr smd)
 		(fp_rect
@@ -344,7 +348,7 @@
 			(at -1.15 1.4 270)
 			(size 1.3 0.25)
 			(layers "F.Cu" "F.Paste" "F.Mask")
-			(net 9 "unconnected-(U1-SW-Pad8)")
+			(net 13 "unconnected-(U1-SW-Pad8)_2")
 			(pinfunction "SW")
 			(pintype "input+no_connect")
 			(thermal_bridge_angle 45)
@@ -354,7 +358,7 @@
 			(at -1.15 2.2 270)
 			(size 1.3 0.25)
 			(layers "F.Cu" "F.Paste" "F.Mask")
-			(net 9 "unconnected-(U1-SW-Pad8)")
+			(net 12 "unconnected-(U1-SW-Pad8)_1")
 			(pinfunction "SW")
 			(pintype "input+no_connect")
 			(thermal_bridge_angle 45)
@@ -364,7 +368,7 @@
 			(at -0.9 1.4 270)
 			(size 0.8 1.85)
 			(layers "F.Cu" "F.Paste" "F.Mask")
-			(net 9 "unconnected-(U1-SW-Pad8)")
+			(net 14 "unconnected-(U1-SW-Pad8)_3")
 			(pinfunction "SW")
 			(pintype "input+no_connect")
 			(thermal_bridge_angle 45)
@@ -517,7 +521,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
@@ -529,7 +533,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM155R71H104KE02-01.pdf"
 			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
@@ -541,7 +545,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 -90)
 			(layer "F.Fab")
 			(hide yes)
@@ -589,7 +593,9 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/598f9321-44d2-40cf-9849-4b0efa47bed9")
+		(sheetname "Root")
 		(sheetfile "UVC-LED-Board.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -761,7 +767,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ProjectFootprints:One_PTH"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -785,7 +791,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -833,7 +839,9 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/8d4a7341-32c3-401e-89c7-dc9706373335")
+		(sheetname "Root")
 		(sheetfile "UVC-LED-Board.kicad_sch")
 		(attr smd)
 		(fp_text user "${REFERENCE}"
@@ -889,7 +897,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -901,7 +909,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://calchip.com/wp-content/uploads/2023/09/GMC-Series-2.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -913,7 +921,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -961,7 +969,9 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/af45c681-d4ff-45d5-90e3-d6ad4642d925")
+		(sheetname "Root")
 		(sheetfile "UVC-LED-Board.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -1133,7 +1143,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ProjectFootprints:One_PTH"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1157,7 +1167,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1205,7 +1215,9 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/c23206fb-2499-4f06-8448-b7fdfd609767")
+		(sheetname "Root")
 		(sheetfile "UVC-LED-Board.kicad_sch")
 		(attr smd)
 		(fp_text user "${REFERENCE}"
@@ -1261,7 +1273,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ProjectFootprints:One_PTH"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1285,7 +1297,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1333,7 +1345,9 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/42ad5d17-d2d5-42dd-b9d1-3234387baba3")
+		(sheetname "Root")
 		(sheetfile "UVC-LED-Board.kicad_sch")
 		(attr smd)
 		(fp_text user "${REFERENCE}"
@@ -1389,7 +1403,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1401,7 +1415,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1413,7 +1427,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1425,7 +1439,7 @@
 				)
 			)
 		)
-		(property "Link" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-071ML/726844"
+		(property "Link" "https://www.digikey.com/en/products/detail/panasonic-electronic-components/ERJ-2RKF1004X/79728"
 			(at 318.77 195.834 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1437,7 +1451,7 @@
 				)
 			)
 		)
-		(property "Part Number" "311-1.00MHRCT-ND"
+		(property "Part Number" "P1.00MLCT-ND"
 			(at 318.77 195.834 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1461,7 +1475,9 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/d0ee0aad-1da2-4483-94f0-549690756a4d")
+		(sheetname "Root")
 		(sheetfile "UVC-LED-Board.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -1633,7 +1649,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1645,7 +1661,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://calchip.com/wp-content/uploads/2023/09/GMC-Series-2.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1657,7 +1673,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1705,7 +1721,9 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/05c6cc78-ae96-4f40-9846-ade62f7df3a0")
+		(sheetname "Root")
 		(sheetfile "UVC-LED-Board.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -1877,7 +1895,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1889,7 +1907,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1901,7 +1919,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1949,7 +1967,9 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/ac8cc0bd-73d6-4068-bc6e-79e6184c36f7")
+		(sheetname "Root")
 		(sheetfile "UVC-LED-Board.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -2110,7 +2130,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "200k"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "c112da4d-4bfa-43ec-b355-c2ac68f0be42")
@@ -2121,7 +2141,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -2133,7 +2153,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -2145,7 +2165,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -2157,7 +2177,7 @@
 				)
 			)
 		)
-		(property "Link" "https://www.digikey.com/en/products/detail/panasonic-electronic-components/ERJ-3EKF1003V/196075"
+		(property "Link" "https://www.digikey.com/en/products/detail/panasonic-electronic-components/ERJ-2RKF2003X/192216"
 			(at 314.452 195.58 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2169,7 +2189,7 @@
 				)
 			)
 		)
-		(property "Part Number" "P100KHCT-ND "
+		(property "Part Number" "P200KLCT-ND"
 			(at 314.452 195.58 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2193,7 +2213,9 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/7ab26bbf-3f41-40ee-8576-4e22f906a9d1")
+		(sheetname "Root")
 		(sheetfile "UVC-LED-Board.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -2365,7 +2387,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ProjectFootprints:One_PTH"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2389,7 +2411,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2437,7 +2459,9 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/82e19c0f-0743-4e19-8dd1-a510cb68dcf8")
+		(sheetname "Root")
 		(sheetfile "UVC-LED-Board.kicad_sch")
 		(attr smd)
 		(fp_text user "${REFERENCE}"
@@ -2493,7 +2517,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ProjectFootprints:One_PTH"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2517,7 +2541,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2565,7 +2589,9 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/58fea73c-7995-4f9f-8863-250edcafab4b")
+		(sheetname "Root")
 		(sheetfile "UVC-LED-Board.kicad_sch")
 		(attr smd)
 		(fp_text user "${REFERENCE}"
@@ -2623,7 +2649,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ProjectFootprints:ZEUBE265-1DA"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2647,7 +2673,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode, small symbol, filled shape"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2698,7 +2724,9 @@
 				(justify mirror)
 			)
 		)
+		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/f8679a67-4fa8-47e7-b469-c8a69645da75")
+		(sheetname "Root")
 		(sheetfile "UVC-LED-Board.kicad_sch")
 		(attr smd)
 		(fp_line

@@ -1,0 +1,19 @@
+### Footprint positions - created on 2025-01-03T21:26:17-0800 ###
+### Printed by KiCad version 8.0.7
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val               Package                 PosX       PosY       Rot  Side
+D1        265_nm_UVC_70_mW  ZEUBE265-1DA        157.5040  -100.0760    0.0000  bottom
+C1        10uF_50V          C_0805_2012Metric   153.5430  -101.1580   90.0000  top
+C4        10uF_50V          C_0805_2012Metric   161.5440   -99.1210   90.0000  top
+C5        0.1uF_50V         C_0402_1005Metric   161.0360  -102.0800  -90.0000  top
+J1        Conn_01x01        One_PTH             163.0680  -102.1080    0.0000  top
+J2        Conn_01x01        One_PTH             159.2580   -96.2660    0.0000  top
+J3        Conn_01x01        One_PTH             153.9240  -103.8860    0.0000  top
+J4        Conn_01x01        One_PTH             157.2260   -96.2660    0.0000  top
+J5        Conn_01x01        One_PTH             161.2900   -96.2660    0.0000  top
+R1        0.68_1/2_W        R_0805_2012Metric   154.2015   -97.5360  180.0000  top
+R2        1_M               R_0402_1005Metric   159.3850   -97.9170  180.0000  top
+R3        100k              R_0402_1005Metric   157.2260   -97.7900  180.0000  top
+U1        MPM6010           MPM6010             157.3560  -101.2080  -90.0000  top
+## End
